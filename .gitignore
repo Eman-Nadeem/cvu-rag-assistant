@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets (never upload real keys)
+.env
+
+# Vector index (rebuilt with: python src/vector_store.py)
+data/chroma/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

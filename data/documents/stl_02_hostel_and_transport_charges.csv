@@ -1,0 +1,8 @@
+service,type,charges_pkr,period
+Hostel,4-seater room,28000,per semester
+Hostel,2-seater room,45000,per semester
+Hostel,Single room,65000,per semester
+Hostel,Mess (meals),18000,per month
+Hostel,Security deposit,10000,"one time, refundable"
+Transport,Within city routes,22000,per semester
+Transport,Outside city routes,30000,per semester

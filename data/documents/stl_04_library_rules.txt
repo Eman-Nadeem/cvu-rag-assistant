@@ -1,0 +1,14 @@
+LIBRARY RULES
+Crescent Valley University
+
+The central library is open from 8:00 AM to 8:00 PM, Monday to Saturday. During final exams it is open until 10:00 PM.
+
+Undergraduate students can borrow up to 3 books for 14 days. Books can be renewed once if no one else has reserved them.
+
+The late return fine is PKR 20 per book per day.
+
+A lost book must be replaced or the student pays twice the current price of the book.
+
+Students can access digital libraries, including the HEC Digital Library, from the campus network using their CVU login.
+
+Silence must be maintained in reading halls. Group discussion is allowed only in discussion rooms, which can be booked for 2 hours at a time.

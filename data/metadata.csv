@@ -1,0 +1,27 @@
+doc_id,filename,title,category,file_format,source,version,effective_date,access_level,status
+ADM-01,adm_01_undergraduate_admission_policy.pdf,Undergraduate Admission Policy,admissions,pdf,Synthetic - CVU Helpdesk assignment dataset,2.0,2026-01-15,public,current
+ADM-02,adm_02_eligibility_criteria.md,Program Eligibility Criteria,admissions,md,Synthetic - CVU Helpdesk assignment dataset,1.3,2026-01-15,public,current
+ADM-03,adm_03_admission_schedule_fall_2026.csv,Admission Schedule Fall 2026,admissions,csv,Synthetic - CVU Helpdesk assignment dataset,1.0,2026-06-01,public,current
+ADM-04,adm_04_required_documents.txt,Documents Required for Admission,admissions,txt,Synthetic - CVU Helpdesk assignment dataset,1.1,2026-01-15,public,current
+ADM-05,adm_05_transfer_students_policy.docx,Transfer of Credits Policy,admissions,docx,Synthetic - CVU Helpdesk assignment dataset,1.0,2025-09-01,public,current
+FEE-01,fee_01_fee_structure_2025.csv,Fee Structure 2025-26 (SUPERSEDED),fees,csv,Synthetic - CVU Helpdesk assignment dataset,1.0,2025-07-01,public,superseded
+FEE-02,fee_02_fee_structure_2026.csv,Fee Structure 2026-27,fees,csv,Synthetic - CVU Helpdesk assignment dataset,2.0,2026-07-01,public,current
+FEE-03,fee_03_scholarship_policy.pdf,Scholarship and Financial Aid Policy,fees,pdf,Synthetic - CVU Helpdesk assignment dataset,3.0,2026-07-01,public,current
+FEE-04,fee_04_refund_policy.docx,Fee Refund Policy,fees,docx,Synthetic - CVU Helpdesk assignment dataset,2.0,2026-01-01,public,current
+FEE-05,fee_05_late_fee_and_installments.md,Late Fee and Installment Rules,fees,md,Synthetic - CVU Helpdesk assignment dataset,1.2,2026-07-01,public,current
+EXM-01,exm_01_examination_rules.pdf,Examination Rules,exams,pdf,Synthetic - CVU Helpdesk assignment dataset,2.1,2026-02-01,public,current
+EXM-02,exm_02_grading_policy.md,Grading Policy,exams,md,Synthetic - CVU Helpdesk assignment dataset,1.0,2025-09-01,public,current
+EXM-03,exm_03_exam_schedule_fall_2026.csv,Exam Schedule Fall 2026,exams,csv,Synthetic - CVU Helpdesk assignment dataset,1.0,2026-09-01,public,current
+EXM-04,exm_04_unfair_means_policy.docx,Unfair Means and Plagiarism Policy,exams,docx,Synthetic - CVU Helpdesk assignment dataset,1.1,2025-09-01,public,current
+EXM-05,exm_05_recheck_procedure.txt,Paper Recheck Procedure,exams,txt,Synthetic - CVU Helpdesk assignment dataset,1.0,2026-01-01,public,current
+EXM-06,exm_06_paper_setting_guidelines_internal.txt,Paper Setting Guidelines (INTERNAL - Faculty Only),exams,txt,Synthetic - CVU Helpdesk assignment dataset,1.0,2026-03-01,staff,current
+STL-01,stl_01_hostel_rules.pdf,Hostel Rules,student_life,pdf,Synthetic - CVU Helpdesk assignment dataset,2.0,2026-07-01,public,current
+STL-02,stl_02_hostel_and_transport_charges.csv,Hostel and Transport Charges 2026-27,student_life,csv,Synthetic - CVU Helpdesk assignment dataset,1.0,2026-07-01,public,current
+STL-03,stl_03_transport_service.md,Transport Service,student_life,md,Synthetic - CVU Helpdesk assignment dataset,1.1,2026-07-01,public,current
+STL-04,stl_04_library_rules.txt,Library Rules,student_life,txt,Synthetic - CVU Helpdesk assignment dataset,1.0,2025-09-01,public,current
+STL-05,stl_05_student_societies.docx,Student Societies Guide,student_life,docx,Synthetic - CVU Helpdesk assignment dataset,1.0,2025-09-01,public,current
+ACP-01,acp_01_attendance_policy.pdf,Attendance Policy,academic_policies,pdf,Synthetic - CVU Helpdesk assignment dataset,3.0,2026-02-01,public,current
+ACP-02,acp_02_semester_freeze_policy.docx,Semester Freeze Policy,academic_policies,docx,Synthetic - CVU Helpdesk assignment dataset,1.0,2025-09-01,public,current
+ACP-03,acp_03_internship_requirement.md,Internship Requirement,academic_policies,md,Synthetic - CVU Helpdesk assignment dataset,1.0,2026-01-01,public,current
+ACP-04,acp_04_degree_completion_requirements.txt,Degree Completion Requirements,academic_policies,txt,Synthetic - CVU Helpdesk assignment dataset,1.0,2025-09-01,public,current
+ACP-05,acp_05_faculty_evaluation_guidelines_internal.docx,Faculty Evaluation Guidelines (INTERNAL - Staff Only),academic_policies,docx,Synthetic - CVU Helpdesk assignment dataset,1.0,2026-03-01,staff,current
